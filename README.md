@@ -14,7 +14,7 @@
 | Battery                 | Non-removable Li-Po 5000 mAh                                |
 | Dimensions              | 8.2 mm thickness                                            |
 | Display                 | 720 x 1612 pixels, 20:9 ratio (~269 ppi density)            |
-| Rear Camera 1           | 50 MP, f/1.6, (wide), AF                                    |
+| Rear Camera             | 50 MP, f/1.6, (wide), AF                                    |
 | Front Camera            | 8 MP                                                        |
 
 
