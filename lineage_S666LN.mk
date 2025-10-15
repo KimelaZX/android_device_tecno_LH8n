@@ -9,6 +9,7 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit_only.mk)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 
 # Inherit some common Lineage stuff.
+TARGET_DISABLE_EPPE := true
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
 # Inherit from S666LN device
@@ -29,3 +30,29 @@ BUILD_FINGERPRINT := Itel/S666LN-OP/itel-S666LN:13/TP1A.220624.014/240513V902:us
 
 # Time
 LINEAGE_VERSION_APPEND_TIME_OF_DAY := true
+
+-include vendor/lineage-priv/keys/keys.mk
+
+TARGET_ENABLE_BLUR := true
+TARGET_INCLUDE_VIPERFX := true
+
+# Camera information (multiple sensors supported)
+AXION_CAMERA_REAR_INFO := 50
+AXION_CAMERA_FRONT_INFO := 8
+
+# Maintainer name (underscores become spaces in the UI)
+AXION_MAINTAINER := gustmynuts
+
+# Processor name (underscores become spaces)
+AXION_PROCESSOR := Mediatek_Helio_G99_Ultimatum
+# Charging
+BYPASS_CHARGE_SUPPORTED := true
+
+# CPU governor support
+PERF_GOV_SUPPORTED := true
+PERF_DEFAULT_GOV := schedutil
+PERF_ANIM_OVERRIDE := true
+
+# Flashlight strength
+TORCH_STR_SUPPORTED := true
+TARGET_INCLUDES_LOS_PREBUILTS := true

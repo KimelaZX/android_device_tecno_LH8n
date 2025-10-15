@@ -3,9 +3,6 @@ import /vendor/etc/init/hw/init.mtkgki.rc
 # MTK project .rc configure
 
 on init
-    mkdir /mnt/media_rw/usbotg 0700 media_rw media_rw
-    mkdir /storage/usbotg 0700 root root
-
     # Set gesture touch permissions
     chown system system /proc/gesture_function
     chmod 0660 /proc/gesture_function
@@ -16,31 +13,7 @@ on init
 on post-fs-data
     chmod 0660 /dev/MAINAF
     chown system camera /dev/MAINAF
-
-    chmod 0660 /dev/MAINAF2
-    chown system camera /dev/MAINAF2
-
-    chmod 0660 /dev/SUBAF
-    chown system camera /dev/SUBAF
-
-    chmod 0660 /dev/GAF001AF
-    chown system camera /dev/GAF001AF
-
-    chmod 0660 /dev/DW9714AF
-    chown system camera /dev/DW9714AF
-
-    chmod 0660 /dev/LC898212AF
-    chown system camera /dev/LC898212AF
-
-    chmod 0660 /dev/BU64745GWZAF
-    chown system camera /dev/BU64745GWZAF
-
-    chown system system /proc/smb/ScreenComm
-    chmod 0660 /proc/smb/ScreenComm
-
-    chmod 0660 /dev/spm
-    chown system system /dev/spm
-
+    # BSP:modify for LRA XLWYEHLYEL-1 by hongwu.zhan 20221104 start
     chown system system /sys/class/leds/vibrator_single/activate
     chown system system /sys/class/leds/vibrator_single/activate_mode
     chown system system /sys/class/leds/vibrator_single/awrw
@@ -77,11 +50,6 @@ on post-fs-data
     chown system system /sys/class/leds/vibrator_single/trigger
     chown system system /sys/class/leds/vibrator_single/uevent
     chown system system /sys/class/leds/vibrator_single/vbat_monitor
-
-on init
-service fuse_usbotg /system/bin/sdcard -u 1023 -g 1023 -w 1023 -d /mnt/media_rw/usbotg /storage/usbotg
-    class late_start
-    disabled
 
 on boot
     # Stop Serial Console
