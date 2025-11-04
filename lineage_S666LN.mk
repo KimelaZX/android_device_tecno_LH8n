@@ -49,6 +49,7 @@ AXION_MAINTAINER := gustmynuts
 
 # Processor name (underscores become spaces)
 AXION_PROCESSOR := Mediatek_Helio_G99_Ultimatum
+
 # Charging
 BYPASS_CHARGE_SUPPORTED := true
 
@@ -56,3 +57,6 @@ BYPASS_CHARGE_SUPPORTED := true
 PERF_GOV_SUPPORTED := true
 PERF_DEFAULT_GOV := schedutil
 PERF_ANIM_OVERRIDE := true
+
+# Add Lineage Apps
+TARGET_INCLUDES_LOS_PREBUILTS := true
