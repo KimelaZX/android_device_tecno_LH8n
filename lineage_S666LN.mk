@@ -36,27 +36,3 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
 LINEAGE_VERSION_APPEND_TIME_OF_DAY := true
 
 -include vendor/lineage-priv/keys/keys.mk
-
-TARGET_ENABLE_BLUR := true
-TARGET_INCLUDE_VIPERFX := true
-
-# Camera information (multiple sensors supported)
-AXION_CAMERA_REAR_INFO := 50
-AXION_CAMERA_FRONT_INFO := 8
-
-# Maintainer name (underscores become spaces in the UI)
-AXION_MAINTAINER := gustmynuts
-
-# Processor name (underscores become spaces)
-AXION_PROCESSOR := Mediatek_Helio_G99_Ultimatum
-
-# Charging
-BYPASS_CHARGE_SUPPORTED := true
-
-# CPU governor support
-PERF_GOV_SUPPORTED := true
-PERF_DEFAULT_GOV := schedutil
-PERF_ANIM_OVERRIDE := true
-
-# Add Lineage Apps
-TARGET_INCLUDES_LOS_PREBUILTS := true
