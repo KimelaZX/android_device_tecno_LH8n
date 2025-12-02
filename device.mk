@@ -114,8 +114,8 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.bluetooth.audio@2.2.vendor:64
 
 # Boot animation
-TARGET_SCREEN_HEIGHT := 1612
-TARGET_SCREEN_WIDTH := 720
+TARGET_SCREEN_HEIGHT := 2460
+TARGET_SCREEN_WIDTH := 1080
 
 # Boot control HAL
 PRODUCT_PACKAGES += \
@@ -529,4 +529,4 @@ PRODUCT_PACKAGES += \
     Aperture
 
 # Inherit the proprietary files
-$(call inherit-product, vendor/itel/S666LN/S666LN-vendor.mk)
+$(call inherit-product, vendor/tecno/LH8n/LH8n-vendor.mk)

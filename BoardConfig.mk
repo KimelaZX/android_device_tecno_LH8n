@@ -4,7 +4,7 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-DEVICE_PATH := device/itel/S666LN
+DEVICE_PATH := device/tecno/LH8n
 KERNEL_PATH := $(DEVICE_PATH)-kernel
 
 # Architecture
@@ -59,7 +59,7 @@ BOARD_MKBOOTIMG_ARGS += --dtb_offset $(BOARD_DTB_OFFSET)
 BOARD_MKBOOTIMG_ARGS += --header_version $(BOARD_BOOT_HEADER_VERSION)
 
 # Bootloader
-TARGET_BOOTLOADER_BOARD_NAME := S666LN
+TARGET_BOOTLOADER_BOARD_NAME := LH8n
 TARGET_NO_BOOTLOADER := true
 
 # Broken Rules
@@ -171,7 +171,7 @@ SYSTEM_EXT_PUBLIC_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/public
 BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/vendor
 
 # OTA assert
-TARGET_OTA_ASSERT_DEVICE := S666LN,itel-S666LN
+TARGET_OTA_ASSERT_DEVICE := LH8n,TECNO-LH8n
 
 # Vendor Security Patch
 VENDOR_SECURITY_PATCH := 2025-01-05
@@ -240,4 +240,4 @@ WIFI_HIDL_UNIFIED_SUPPLICANT_SERVICE_RC_ENTRY := true
 TARGET_KERNEL_SOURCE := $(KERNEL_PATH)/kernel-headers
 
 # Inherit the proprietary files
-include vendor/itel/S666LN/BoardConfigVendor.mk
+include vendor/tecno/LH8n/BoardConfigVendor.mk

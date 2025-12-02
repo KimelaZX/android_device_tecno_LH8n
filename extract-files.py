@@ -20,7 +20,7 @@ from extract_utils.main import (
 )
 
 namespace_imports = [
-    'device/itel/S666LN',
+    'device/tecno/LH8n',
     'hardware/mediatek',
     'hardware/mediatek/libmtkperf_client',
     'hardware/millennium',
@@ -110,8 +110,8 @@ blob_fixups: blob_fixups_user_type = {
 }  # fmt: skip
 
 module = ExtractUtilsModule(
-    'S666LN',
-    'itel',
+    'LH8n',
+    'tecno',
     blob_fixups=blob_fixups,
     lib_fixups=lib_fixups,
     namespace_imports=namespace_imports,

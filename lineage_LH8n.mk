@@ -12,25 +12,25 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 TARGET_DISABLE_EPPE := true
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
-# Inherit from S666LN device
-$(call inherit-product, device/itel/S666LN/device.mk)
+# Inherit from LH8n device
+$(call inherit-product, device/tecno/LH8n/device.mk)
 
-BOARD_VENDOR := Itel
-PRODUCT_NAME := lineage_S666LN
-PRODUCT_DEVICE := S666LN
-PRODUCT_MANUFACTURER := ITEL
-PRODUCT_BRAND := itel
-PRODUCT_MODEL := itel S666LN
+BOARD_VENDOR := TECNO
+PRODUCT_NAME := lineage_LH8n
+PRODUCT_DEVICE := LH8n
+PRODUCT_MANUFACTURER := TECNO
+PRODUCT_BRAND := TECNO
+PRODUCT_MODEL := TECNO LH8n
 
 PRODUCT_GMS_CLIENTID_BASE := android-transsion
-PRODUCT_SYSTEM_NAME := S666LN-OP
-PRODUCT_SYSTEM_DEVICE := S666LN
+PRODUCT_SYSTEM_NAME := LH8n-OP
+PRODUCT_SYSTEM_DEVICE := LH8n
     
 PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildDesc="sys_tssi_64_armv82_itel-user 13 TP1A.220624.014 607469 release-keys" \
     BuildFingerprint=Itel/S666LN-OP/itel-S666LN:13/TP1A.220624.014/240513V1350:user/release-keys \
-    DeviceProduct=S666LN-OP \
-    DeviceName=itel-S666LN
+    DeviceProduct=LH8n-OP \
+    DeviceName=TECNO-LH8n
 
 # Time
 LINEAGE_VERSION_APPEND_TIME_OF_DAY := true
